@@ -1453,3 +1453,10 @@ blockquote.fgi cite {
   svg { max-width: 100%; }
   a { text-decoration: none; }
 }
+/* Overseas comparison and separated candidate notes. */
+.bm-benchmark-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bm-benchmark-grid .intent-card p + p { margin-top: 14px; }
+.bm-benchmark-grid a, .callout a { text-decoration: underline; }
+details.checkpoint-card > summary { cursor: pointer; font-size: 1.1rem; font-weight: 700; padding: 8px 0 20px; }
+@media (max-width: 760px) { .bm-benchmark-grid { grid-template-columns: 1fr; } }
+@media print { details.checkpoint-card:not([open]) > :not(summary) { display: none; } }

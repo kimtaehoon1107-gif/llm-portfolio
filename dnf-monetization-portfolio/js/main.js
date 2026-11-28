@@ -48,8 +48,8 @@ if (completionChart) {
     completionChart.replaceChildren();
 
     completionChart.append(
-      createSvgElement('title', {}, '개봉 횟수에 따른 핵심 보상 4종 전체 수집 완료 확률'),
-      createSvgElement('desc', {}, '100회 완료 확률은 6.1%, 150회는 31.3%입니다. 평균 완료 시점은 160.8회, 절반이 완료하는 시점은 169회, 95% 이상이 완료하는 시점은 198회입니다.')
+      createSvgElement('title', { id: 'completion-figure-title' }, '개봉 횟수에 따른 핵심 보상 4종 전체 수집 완료 확률'),
+      createSvgElement('desc', { id: 'completion-figure-desc' }, '100회 완료 확률은 6.1%, 150회는 31.3%입니다. 평균 완료 시점은 160.8회, 절반이 완료하는 시점은 169회, 95% 이상이 완료하는 시점은 198회이며 이때 약 96.0%가 완료합니다. 실제 이용자 통계가 아닌 초기화 없는 확률 모형입니다.')
     );
 
     [0, 25, 50, 75, 100].forEach((tick) => {
