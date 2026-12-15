@@ -474,6 +474,13 @@ img { max-width: 100%; }
 
 .project-preview figcaption a { color: var(--accent-ink); }
 
+#dnf-qa .project-preview figcaption > span { display: block; }
+
+#dnf-qa .project-top { flex-wrap: wrap; }
+
+.qa-actions { margin-bottom: 20px; }
+.qa-actions .btn { min-height: 44px; }
+
 .project-top {
   display: flex;
   align-items: center;
